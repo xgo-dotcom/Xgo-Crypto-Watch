@@ -1,4 +1,4 @@
-# Xgo Crypto Watch — Demo — v100.0
+# Xgo Crypto Watch — Demo — v1000.0
 
 An original demo crypto watchlist dashboard, single-file HTML, in the
 same dark style as the Xgo Exchange demo and the Xgo Threat Intel
@@ -151,3 +151,38 @@ Nothing has been published to GitHub, Google Drive or Gumroad.
 ## Contribute
 
 Want to help add to this project? See [CONTRIBUTING.md](CONTRIBUTING.md). Contributions are welcome via pull request and are licensed to Joel Garland / Xgo — see CONTRIBUTING.md for details.
+
+## New specifications upgrade — v1000.0 (28 Dec 2026)
+
+Upgraded locally to the Xgo new specifications: version label **v1000.0** shown in the app, a left-hand scrolling icon rail (every button scrolls to the top, a section, or the help/limits section), phone-first responsive layout with no horizontal overflow at 390px, dark terminal professional design, and honest demo/starter limits stated in-app and here. This package stays separate and single-purpose.
+
+### How to use
+
+Open `index.html` in a browser (phone or desktop) — no build step.
+
+1. Check the demo portfolio value, profit/loss and allocation at the top.
+2. Browse/search/sort the 8-coin demo watchlist and tap a coin for its detail panel.
+3. Try the Bull run / Crash / Flat day demo scenarios, or pause the simulated ticks.
+4. Set demo price alerts from a coin's detail panel and watch the demo log.
+
+### Honest limits
+
+Demo only — simulated prices and invented demo holdings. Not live prices, not a wallet or exchange, no real money and no trading. Nothing here is financial advice; check a trusted source for real prices.
+
+### Local & privacy
+
+Local only: watchlist choices and demo alerts save in this browser (localStorage). No account, no keys and no network calls; works offline.
+
+### Guide & promo
+
+Step-by-step guide picture: `guide.png`. Promo video: `promo.mp4`. Both are referenced for the GitHub package where they exist; they are not added by this local upgrade.
+
+### Tests
+
+Run `node test.js` (Node with jsdom available). All checks must pass with 0 JS errors before this package is called upgraded.
+
+### Permission rules & licence
+
+Ask first / open an issue before coding. Pull requests only, at least one approval, and moelzy merges. Publishing to GitHub/Gumroad needs moelzy's approval, in batches, with live links sent per section — do not push, delete, merge, or change visibility/licences without that approval.
+
+© Joel Garland / Xgo — All Rights Reserved. Do not copy, redistribute or use commercially without permission.
