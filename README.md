@@ -139,7 +139,7 @@ network calls, works offline.
 - Re-tested after v1.2 Peak Performance upgrade (13 Dec 2026): 17/17 pass, 0 errors — including in-place tick updates (same 8 rows), debounced search (morpho → 1 row, no-match empty state), gainers 5 / losers 3 filters, star + watchlist persistence, sort, pause toggle and demo-log cap.
 - jsdom functional tests: **99/99 pass, 0 errors** (13 Dec 2026, v100.0) — page loads with v100.0 in header and footer and demo-only / no-live-feed / no-real-money labelling and no fetch/XHR or external scripts, 8 coin rows render (BTC A$142,850.00, MORPHO A$1.92, DOGE +8.2%, 8 sparklines, volume BTC A$3.8B / MORPHO A$2.4M), top gainers order DOGE → SOL → BTC and top losers starting with Morpho −3.1%, portfolio totals A$825.51 / +A$66.53 / +8.8% with 4 holding rows and cost basis A$758.99, allocation bars for 4 holdings summing to ~100% (SOL largest), market overview A$3.90T total cap / 72.1% BTC dominance / Dogecoin best at +8.2%, search narrows to 1 row for `morpho` and shows the empty state for no match, Gainers filter 5 rows / Losers 3 rows / All 8 rows, default watchlist BTC/ETH/MORPHO, star adds and removes SOL with the watchlist filter following and localStorage persistence, sorts put DOGE first by 24h and 7d change and by cheapest price, Bitcoin first by name and by market cap, `tick()` jitters the BTC price within ±0.4% and updates the last-tick time, Pause/Resume button toggles its label and paused state, demo log starts and caps at 8 and clears, detail panel opens for BTC (volume, 24h range, big sparkline, alert form) and by row click for ETH and closes with Esc, alerts set/remove/save/fire-on-tick with the fired alert logged, Bull run raises and Crash lowers BTC with Reset restoring A$142,850.00 exactly, watchlist CSV (header + 8 rows) and portfolio CSV (header + 4 rows, MORPHO row included), light theme applies and persists in localStorage and returns to dark, `/` focuses search and `P` toggles pause, and both tables sit in horizontal-scroll wrappers with the 375px-friendly breakpoints in place.
 
-Suggested price if listed on Gumroad: US$19, in line with Joel's
+Subscription: A$20/month, in line with Joel's
 affordable catalogue. Suggested GitHub repo (private, after approval):
 `Xgo-Crypto-Watch`.
 
@@ -183,6 +183,15 @@ Run `node test.js` (Node with jsdom available). All checks must pass with 0 JS e
 
 ### Permission rules & licence
 
-Ask first / open an issue before coding. Pull requests only, at least one approval, and moelzy merges. Publishing to GitHub/Gumroad needs moelzy's approval, in batches, with live links sent per section — do not push, delete, merge, or change visibility/licences without that approval.
+Ask first / open an issue before coding. Pull requests only, at least one approval, and moelzy merges. Publishing to GitHub/Stripe/PayPal needs moelzy's approval, in batches, with live links sent per section — do not push, delete, merge, or change visibility/licences without that approval.
 
 © Joel Garland / Xgo — All Rights Reserved. Do not copy, redistribute or use commercially without permission.
+
+## 👑 Subscribe — A$20/month (Stripe or PayPal, subscription only)
+
+- **Subscribe with Stripe — A$20/month:** live now — [subscribe safely on Stripe](https://buy.stripe.com/7sY14nbvdgUp8IebJM33W00) (pay only on Stripe checkout).
+- **Subscribe with PayPal — A$20/month:** checkout being set up by the owner (not live yet, no payment taken here).
+- Subscription only — no one-off purchase. Software package + app included; cancel any time with Stripe (or PayPal once live).
+- Pay only on Stripe or PayPal checkout — never by bank transfer, gift card or code. No card details are entered in this app.
+- PayPal subscription checkout is still being set up by the owner; the Stripe link above is the live checkout. Owner bank/tax setup stays inside Stripe/PayPal only — never in chat or this repo.
+
