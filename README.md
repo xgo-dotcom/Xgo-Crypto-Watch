@@ -79,6 +79,7 @@ network calls, works offline.
 - `index.html` — the whole app (HTML, CSS, JavaScript)
 - `README.md` — this file
 
+Also included in this package: `.editorconfig` · `.gitattributes` · `.github` · `.gitignore` · `404.html` · `BRANCH-PROTECTION.md` · `CHANGELOG.md` · `CODEOWNERS` · `CODE_OF_CONDUCT.md` · `CONTRIBUTING.md` · `LICENSE` · `PRIVACY.md` · `SECURITY.md` · `SUPPORT.md` · `test.js` — support, privacy, security, licence and GitHub permission files where shown. Ask first / pull request only / only moelzy merges; never send passwords, card details or codes.
 
 ## Changelog
 
@@ -139,11 +140,9 @@ network calls, works offline.
 - Re-tested after v1.2 Peak Performance upgrade (13 Dec 2026): 17/17 pass, 0 errors — including in-place tick updates (same 8 rows), debounced search (morpho → 1 row, no-match empty state), gainers 5 / losers 3 filters, star + watchlist persistence, sort, pause toggle and demo-log cap.
 - jsdom functional tests: **99/99 pass, 0 errors** (13 Dec 2026, v100.0) — page loads with v100.0 in header and footer and demo-only / no-live-feed / no-real-money labelling and no fetch/XHR or external scripts, 8 coin rows render (BTC A$142,850.00, MORPHO A$1.92, DOGE +8.2%, 8 sparklines, volume BTC A$3.8B / MORPHO A$2.4M), top gainers order DOGE → SOL → BTC and top losers starting with Morpho −3.1%, portfolio totals A$825.51 / +A$66.53 / +8.8% with 4 holding rows and cost basis A$758.99, allocation bars for 4 holdings summing to ~100% (SOL largest), market overview A$3.90T total cap / 72.1% BTC dominance / Dogecoin best at +8.2%, search narrows to 1 row for `morpho` and shows the empty state for no match, Gainers filter 5 rows / Losers 3 rows / All 8 rows, default watchlist BTC/ETH/MORPHO, star adds and removes SOL with the watchlist filter following and localStorage persistence, sorts put DOGE first by 24h and 7d change and by cheapest price, Bitcoin first by name and by market cap, `tick()` jitters the BTC price within ±0.4% and updates the last-tick time, Pause/Resume button toggles its label and paused state, demo log starts and caps at 8 and clears, detail panel opens for BTC (volume, 24h range, big sparkline, alert form) and by row click for ETH and closes with Esc, alerts set/remove/save/fire-on-tick with the fired alert logged, Bull run raises and Crash lowers BTC with Reset restoring A$142,850.00 exactly, watchlist CSV (header + 8 rows) and portfolio CSV (header + 4 rows, MORPHO row included), light theme applies and persists in localStorage and returns to dark, `/` focuses search and `P` toggles pause, and both tables sit in horizontal-scroll wrappers with the 375px-friendly breakpoints in place.
 
-Subscription: A$20/month, in line with Joel's
-affordable catalogue. Suggested GitHub repo (private, after approval):
-`Xgo-Crypto-Watch`.
+Subscription: A$20/month via the official Stripe checkout in this package.
 
-Nothing has been published to GitHub, Google Drive or Gumroad.
+Status (30 Dec 2026): part of the Xgo catalogue on GitHub (ask-first, permission-only; only moelzy merges). Subscription-only via Xgo Premium A$20/month at the official Stripe checkout in this package — no one-off sale. Local upgrades batch for moelzy's approval before pushing.
 
 ---
 © 2026 Joel Garland / Xgo — All rights reserved. Do not copy, redistribute or use commercially without permission.
@@ -195,3 +194,18 @@ Ask first / open an issue before coding. Pull requests only, at least one approv
 - Pay only on Stripe or PayPal checkout — never by bank transfer, gift card or code. No card details are entered in this app.
 - PayPal subscription checkout is still being set up by the owner; the Stripe link above is the live checkout. Owner bank/tax setup stays inside Stripe/PayPal only — never in chat or this repo.
 
+## Add to your phone Home Screen
+
+Open this package's `index.html` in your phone browser, then use **Add to Home Screen** (iPhone Safari: Share button; Android Chrome: browser menu) to keep an Xgo shortcut with the rest of your apps. This is a browser shortcut, not an App Store or Google Play install: it opens the same page, needs the file or hosted page to stay where it is, and does not change the honest demo/starter limits above. It never asks for your password, card details or one-time codes.
+
+
+## Support
+
+See `SUPPORT.md` for how to get help, the honest demo/starter limits, and the permission-only contribution rules (ask first, pull request only, only moelzy merges).
+
+See `PRIVACY.md` for what stays on your device, the external checkout/link rules, and the honest demo/starter limits (ask first, pull request only, only moelzy merges).
+
+
+## Package picture
+
+Xgo Crypto Watch uses the Xgo realistic professional v4 picture (deep navy/gold, adult presentation, no cartoon/kid look), embedded as the hero/guide picture in `index.html`. Image: AI-generated realistic picture — not a photograph. Honest limits: An original demo crypto watchlist dashboard, single-file HTML, in the same dark style as the Xgo Exchange….
